@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime Fitness | Gallery</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="index.html" class="logo">
+                    <span class="logo-text">PRIME</span>
+                    <span class="logo-sub">FITNESS</span>
+                </a>
+                
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="trainers.html" class="nav-link">Trainers</a></li>
+                    <li><a href="membership.html" class="nav-link">Membership</a></li>
+                    <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li><a href="membership.html" class="btn btn-primary btn-small">Join Now</a></li>
+                </ul>
+                
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Gallery Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>GALLERY</h1>
+            <p>Take a tour of our facilities and community</p>
+        </div>
+    </section>
+
+    <!-- Gallery Filter -->
+    <section class="gallery-filter">
+        <div class="container">
+            <div class="filter-container">
+                <h3>Filter Gallery</h3>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All Photos</button>
+                    <button class="filter-btn" data-filter="facilities">Facilities</button>
+                    <button class="filter-btn" data-filter="equipment">Equipment</button>
+                    <button class="filter-btn" data-filter="classes">Classes</button>
+                    <button class="filter-btn" data-filter="trainers">Trainers</button>
+                    <button class="filter-btn" data-filter="events">Events</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="gallery-grid-page">
+        <div class="container">
+            <div class="gallery-container">
+                <!-- Image 1 - Facilities -->
+                <div class="gallery-item" data-category="facilities">
+                    <div class="gallery-img">
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Modern Gym Interior">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h4>Modern Gym Interior</h4>
+                                <p>Spacious workout area with premium flooring</p>
+                            </div>
+                            <div class="gallery-action">
+                                <button class="view-btn" data-image="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" data-title="Modern Gym Interior" data-description="Our spacious workout area with premium rubber flooring and natural lighting.">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Image 2 - Equipment -->
+                <div class="gallery-item" data-category="equipment">
+                    <div class="gallery-img">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Advanced Cardio Machines">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h4>Advanced Cardio Machines</h4>
+                                <p>Latest treadmill and elliptical trainers</p>
+                            </div>
+                            <div class="gallery-action">
+                                <button class="view-btn" data-image="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" data-title="Advanced Cardio Machines" data-description="Latest generation cardio equipment with touchscreen displays and connectivity.">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Image 3 - Equipment -->
+                <div class="gallery-item" data-category="equipment">
+                    <div class="gallery-img">
+                        <img src="https://thebarbell.com/wp-content/uploads/2023/11/free-weights-or-machines.jpg" alt="Free Weights Section">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h4>Free Weights Section</h4>
+                                <p>Complete range of dumbbells and barbells</p>
+                            </div>
+                            <div class="gallery-action">
+                                <button class="view-btn" data-image="https://images.unsplash.com/photo-1534367507877-0edd93bd013b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" data-title="Free Weights Section" data-description="Comprehensive free weights area with racks from 2.5kg to 50kg dumbbells.">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Image 4 - Classes -->
+                <div class="gallery-item" data-category="classes">
+                    <div class="gallery-img">
+                        <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Group Yoga Session">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h4>Group Yoga Session</h4>
+                                <p>Evening yoga for relaxation and flexibility</p>
+                            </div>
+                            <div class="gallery-action">
+                                <button class="view-btn" data-image="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" data-title="Group Yoga Session" data-description="Evening yoga classes focusing on flexibility, balance, and stress relief.">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Image 5 - Classes -->
+                <div class="gallery-item" data-category="classes">
+                    <div class="gallery-img">
+                        <img src="https://images.unsplash.com/photo-1594737625785-a6cbdabd333c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Spin Class in Action">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h4>Spin Class in Action</h4>
+                                <p>High-energy indoor cycling session</p>
+                            </div>
+                            <div class="gallery-action">
+                                <button class="view-btn" data-image="https://images.unsplash.com/photo-1594737625785-a6cbdabd333c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" data-title="Spin Class in Action" data-description="High-intensity spin classes with immersive lighting and sound system.">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Image 6 - Trainers -->
+                <div class="gallery-item" data-category="trainers">
+                    <div class="gallery-img">
+                        <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Personal Training Session">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h4>Personal Training Session</h4>
+                                <p>One-on-one coaching with expert trainers</p>
+                            </div>
+                            <div class="gallery-action">
+                                <button class="view-btn" data-image="https://images.unsplash.com/photo-1594381898411-846e7d193883?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" data-title="Personal Training Session" data-description="Certified trainers providing personalized workout plans and technique guidance.">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Image 7 - Facilities -->
+                <div class="gallery-item" data-category="facilities">
+                    <div class="gallery-img">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Premium Locker Rooms">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h4>Premium Locker Rooms</h4>
+                                <p>Luxurious changing and shower facilities</p>
+                            </div>
+                            <div class="gallery-action">
+                                <button class="view-btn" data-image="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" data-title="Premium Locker Rooms" data-description="Modern locker rooms with premium amenities, sauna, and steam room.">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Image 8 - Events -->
+                <div class="gallery-item" data-category="events">
+                    <div class="gallery-img">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Fitness Challenge Event">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h4>Fitness Challenge Event</h4>
+                                <p>Monthly member fitness competitions</p>
+                            </div>
+                            <div class="gallery-action">
+                                <button class="view-btn" data-image="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" data-title="Fitness Challenge Event" data-description="Monthly fitness challenges that build community and motivation among members.">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Image 9 - Facilities -->
+                <div class="gallery-item" data-category="facilities">
+                    <div class="gallery-img">
+                        <img src="https://www.sideaita.it/wp-content/uploads/2021/08/functional-area.jpg" alt="Functional Training Zone">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h4>Functional Training Zone</h4>
+                                <p>Versatile space for dynamic workouts</p>
+                            </div>
+                            <div class="gallery-action">
+                                <button class="view-btn" data-image="https://images.unsplash.com/photo-1549060279-7e168fce7090?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" data-title="Functional Training Zone" data-description="Open area dedicated to functional training with TRX, kettlebells, and resistance bands.">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Image 10 - Classes -->
+                <div class="gallery-item" data-category="classes">
+                    <div class="gallery-img">
+                        <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="HIIT Workout Class">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h4>HIIT Workout Class</h4>
+                                <p>High-intensity interval training session</p>
+                            </div>
+                            <div class="gallery-action">
+                                <button class="view-btn" data-image="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" data-title="HIIT Workout Class" data-description="High-intensity interval training classes for maximum calorie burn and endurance building.">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Image 11 - Trainers -->
+                <div class="gallery-item" data-category="trainers">
+                    <div class="gallery-img">
+                        <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Group Training Session">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h4>Group Training Session</h4>
+                                <p>Small group coaching for personalized attention</p>
+                            </div>
+                            <div class="gallery-action">
+                                <button class="view-btn" data-image="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" data-title="Group Training Session" data-description="Small group training sessions that combine personalized attention with group motivation.">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Image 12 - Events -->
+                <div class="gallery-item" data-category="events">
+                    <div class="gallery-img">
+                        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Member Social Gathering">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h4>Member Social Gathering</h4>
+                                <p>Community building after-workout events</p>
+                            </div>
+                            <div class="gallery-action">
+                                <button class="view-btn" data-image="https://images.unsplash.com/photo-1518611012118-696072aa579a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" data-title="Member Social Gathering" data-description="Monthly social events where members can connect, share experiences, and build fitness friendships.">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="load-more">
+                <button class="btn btn-secondary" id="loadMore">LOAD MORE PHOTOS</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Tour -->
+    <section class="video-tour">
+        <div class="container">
+            <h2 class="section-title">VIDEO TOUR</h2>
+            <p class="section-subtitle">Take a virtual tour of our facilities</p>
+            
+            <div class="video-container">
+                <div class="video-placeholder">
+                    <div class="video-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Video Thumbnail">
+                        <div class="play-button">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h3>Prime Fitness Virtual Tour</h3>
+                        <p>Join us for a guided tour of our 15,000 sq ft facility, featuring all our amenities and equipment.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="video-gallery">
+                <div class="video-item">
+                    <div class="video-thumb">
+                        <img src="https://media.istockphoto.com/id/1937164504/photo/man-dumbbell-and-weightlifting-in-fitness-workout-or-arm-exercise-on-bench-at-indoor-gym.jpg?s=612x612&w=0&k=20&c=0hE2lkA56dsaWVkSZrmeiEf04jRC3yUrtbigGWfXvvU=" alt="Strength Training">
+                        <div class="play-icon">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                    <h4>Strength Training Demo</h4>
+                </div>
+                
+                <div class="video-item">
+                    <div class="video-thumb">
+                        <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Yoga Class">
+                        <div class="play-icon">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                    <h4>Yoga Class Preview</h4>
+                </div>
+                
+                <div class="video-item">
+                    <div class="video-thumb">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Member Testimonial">
+                        <div class="play-icon">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                    <h4>Member Success Stories</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox-modal">
+        <div class="lightbox-content">
+            <button class="lightbox-close"><i class="fas fa-times"></i></button>
+            <div class="lightbox-image">
+                <img src="" alt="">
+            </div>
+            <div class="lightbox-info">
+                <h3 class="lightbox-title"></h3>
+                <p class="lightbox-description"></p>
+            </div>
+            <div class="lightbox-controls">
+                <button class="lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+                <button class="lightbox-next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">
+                        <span class="logo-text">PRIME</span>
+                        <span class="logo-sub">FITNESS</span>
+                    </a>
+                    <p>Prime Fitness is a premium gym focused on strength, cardio and lifestyle fitness.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="trainers.html">Trainers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Other Links</h3>
+                    <ul>
+                        <li><a href="membership.html">Membership</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Fitness Street, New York, NY 10001</li>
+                        <li><i class="fas fa-phone"></i> (123) 456-7890</li>
+                        <li><i class="fas fa-envelope"></i> info@primefitness.com</li>
+                        <li><i class="fas fa-clock"></i> Open 24/7</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Prime Fitness. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+    
+    <script>
+        // Gallery page specific JavaScript
+        $(document).ready(function() {
+            // Gallery filter functionality
+            $('.filter-btn').click(function() {
+                const filter = $(this).data('filter');
+                
+                // Update active filter button
+                $('.filter-btn').removeClass('active');
+                $(this).addClass('active');
+                
+                // Filter gallery items
+                if (filter === 'all') {
+                    $('.gallery-item').fadeIn(400);
+                } else {
+                    $('.gallery-item').each(function() {
+                        if ($(this).data('category') === filter) {
+                            $(this).fadeIn(400);
+                        } else {
+                            $(this).fadeOut(400);
+                        }
+                    });
+                }
+            });
+            
+            // Lightbox functionality
+            let currentImageIndex = 0;
+            const galleryItems = $('.gallery-item');
+            const lightbox = $('.lightbox-modal');
+            const lightboxImage = $('.lightbox-image img');
+            const lightboxTitle = $('.lightbox-title');
+            const lightboxDescription = $('.lightbox-description');
+            
+            // Open lightbox
+            $('.view-btn').click(function() {
+                const imageUrl = $(this).data('image');
+                const title = $(this).data('title');
+                const description = $(this).data('description');
+                
+                currentImageIndex = $(this).closest('.gallery-item').index();
+                
+                lightboxImage.attr('src', imageUrl);
+                lightboxTitle.text(title);
+                lightboxDescription.text(description);
+                
+                lightbox.addClass('active');
+                $('body').css('overflow', 'hidden');
+            });
+            
+            // Close lightbox
+            $('.lightbox-close').click(function() {
+                lightbox.removeClass('active');
+                $('body').css('overflow', 'auto');
+            });
+            
+            lightbox.click(function(e) {
+                if ($(e.target).hasClass('lightbox-modal')) {
+                    lightbox.removeClass('active');
+                    $('body').css('overflow', 'auto');
+                }
+            });
+            
+            // Lightbox navigation
+            $('.lightbox-next').click(function() {
+                currentImageIndex = (currentImageIndex + 1) % galleryItems.length;
+                updateLightbox();
+            });
+            
+            $('.lightbox-prev').click(function() {
+                currentImageIndex = (currentImageIndex - 1 + galleryItems.length) % galleryItems.length;
+                updateLightbox();
+            });
+            
+            function updateLightbox() {
+                const currentItem = galleryItems.eq(currentImageIndex);
+                const imageUrl = currentItem.find('.view-btn').data('image');
+                const title = currentItem.find('.view-btn').data('title');
+                const description = currentItem.find('.view-btn').data('description');
+                
+                lightboxImage.attr('src', imageUrl);
+                lightboxTitle.text(title);
+                lightboxDescription.text(description);
+            }
+            
+            // Keyboard navigation for lightbox
+            $(document).keydown(function(e) {
+                if (lightbox.hasClass('active')) {
+                    if (e.keyCode === 27) { // ESC key
+                        lightbox.removeClass('active');
+                        $('body').css('overflow', 'auto');
+                    } else if (e.keyCode === 37) { // Left arrow
+                        $('.lightbox-prev').click();
+                    } else if (e.keyCode === 39) { // Right arrow
+                        $('.lightbox-next').click();
+                    }
+                }
+            });
+            
+            // Load more functionality
+            $('#loadMore').click(function() {
+                // In a real implementation, this would load more images from a server
+                // For demo, we'll just show an alert
+                alert('More photos would be loaded from the server in a real implementation.');
+            });
+            
+            // Video play functionality
+            $('.play-button, .play-icon').click(function() {
+                alert('Video would play in a lightbox or modal. For this demo, we\'re showing an alert.');
+            });
+        });
+    </script>
+    
+    <style>
+        /* Additional styles for gallery page */
+        .page-hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 150px 0 80px;
+            text-align: center;
+            margin-top: 80px;
+        }
+        
+        .page-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+        }
+        
+        .page-hero p {
+            font-size: 1.3rem;
+            color: var(--light-gray);
+        }
+        
+        .gallery-filter {
+            padding: 40px 0;
+            background-color: var(--light-color);
+        }
+        
+        .filter-container {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .filter-container h3 {
+            margin-bottom: 20px;
+            color: var(--secondary-color);
+        }
+        
+        .filter-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+        }
+        
+        .filter-btn {
+            padding: 10px 20px;
+            background-color: white;
+            border: 2px solid #ddd;
+            border-radius: 30px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .filter-btn:hover, .filter-btn.active {
+            background-color: var(--primary-color);
+            color: white;
+            border-color: var(--primary-color);
+        }
+        
+        .gallery-grid-page {
+            padding: 80px 0;
+            background-color: white;
+        }
+        
+        .gallery-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .gallery-item {
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            height: 250px;
+        }
+        
+        .gallery-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+        
+        .gallery-img {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+        
+        .gallery-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+        
+        .gallery-item:hover .gallery-img img {
+            transform: scale(1.1);
+        }
+        
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.7) 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 20px;
+            opacity: 0;
+            transition: var(--transition);
+        }
+        
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+        
+        .gallery-info h4 {
+            color: white;
+            margin-bottom: 5px;
+            font-size: 1.3rem;
+        }
+        
+        .gallery-info p {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 0.9rem;
+        }
+        
+        .gallery-action {
+            text-align: right;
+        }
+        
+        .view-btn {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .view-btn:hover {
+            background-color: var(--accent-color);
+            transform: scale(1.1);
+        }
+        
+        .load-more {
+            text-align: center;
+        }
+        
+        .video-tour {
+            padding: 80px 0;
+            background-color: var(--light-color);
+        }
+        
+        .video-container {
+            max-width: 900px;
+            margin: 40px auto;
+            background-color: white;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+        
+        .video-placeholder {
+            position: relative;
+        }
+        
+        .video-thumbnail {
+            position: relative;
+            height: 400px;
+            overflow: hidden;
+        }
+        
+        .video-thumbnail img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .play-button {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 80px;
+            height: 80px;
+            background-color: var(--primary-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2rem;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .play-button:hover {
+            background-color: var(--accent-color);
+            transform: translate(-50%, -50%) scale(1.1);
+        }
+        
+        .video-info {
+            padding: 30px;
+        }
+        
+        .video-info h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--secondary-color);
+        }
+        
+        .video-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .video-item {
+            background-color: white;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .video-item:hover {
+            transform: translateY(-10px);
+        }
+        
+        .video-thumb {
+            position: relative;
+            height: 150px;
+            overflow: hidden;
+        }
+        
+        .video-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .play-icon {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 50px;
+            height: 50px;
+            background-color: rgba(255, 0, 0, 0.8);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .video-item:hover .play-icon {
+            background-color: var(--primary-color);
+        }
+        
+        .video-item h4 {
+            padding: 20px;
+            text-align: center;
+        }
+        
+        /* Lightbox styles */
+        .lightbox-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.9);
+            z-index: 2000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+        }
+        
+        .lightbox-modal.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .lightbox-content {
+            position: relative;
+            max-width: 90%;
+            max-height: 90%;
+            background-color: white;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            transform: scale(0.8);
+            transition: transform 0.3s ease;
+        }
+        
+        .lightbox-modal.active .lightbox-content {
+            transform: scale(1);
+        }
+        
+        .lightbox-close {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            width: 40px;
+            height: 40px;
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            font-size: 1.2rem;
+            cursor: pointer;
+            z-index: 10;
+        }
+        
+        .lightbox-image {
+            max-height: 70vh;
+            overflow: hidden;
+        }
+        
+        .lightbox-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        .lightbox-info {
+            padding: 20px;
+        }
+        
+        .lightbox-title {
+            margin-bottom: 10px;
+            color: var(--secondary-color);
+        }
+        
+        .lightbox-description {
+            color: var(--gray-color);
+        }
+        
+        .lightbox-controls {
+            position: absolute;
+            top: 50%;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            padding: 0 20px;
+            transform: translateY(-50%);
+        }
+        
+        .lightbox-prev, .lightbox-next {
+            width: 50px;
+            height: 50px;
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .lightbox-prev:hover, .lightbox-next:hover {
+            background-color: var(--accent-color);
+        }
+        
+        @media (max-width: 768px) {
+            .page-hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .gallery-container {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            }
+            
+            .video-thumbnail {
+                height: 250px;
+            }
+            
+            .lightbox-controls {
+                padding: 0 10px;
+            }
+            
+            .lightbox-prev, .lightbox-next {
+                width: 40px;
+                height: 40px;
+                font-size: 1rem;
+            }
+        }
+    </style>
+</body>
+</html>

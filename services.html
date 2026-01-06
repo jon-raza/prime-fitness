@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime Fitness | Our Services</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="index.html" class="logo">
+                    <span class="logo-text">PRIME</span>
+                    <span class="logo-sub">FITNESS</span>
+                </a>
+                
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link active">Services</a></li>
+                    <li><a href="trainers.html" class="nav-link">Trainers</a></li>
+                    <li><a href="membership.html" class="nav-link">Membership</a></li>
+                    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li><a href="membership.html" class="btn btn-primary btn-small">Join Now</a></li>
+                </ul>
+                
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Services Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>OUR SERVICES</h1>
+            <p>Comprehensive fitness solutions for every goal</p>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="services-overview">
+        <div class="container">
+            <h2 class="section-title">COMPREHENSIVE FITNESS SERVICES</h2>
+            <p class="section-subtitle">From strength training to specialized programs, we have everything you need</p>
+            
+            <div class="services-tabs">
+                <div class="tabs-header">
+                    <button class="tab-btn active" data-tab="strength">Strength Training</button>
+                    <button class="tab-btn" data-tab="cardio">Cardio Training</button>
+                    <button class="tab-btn" data-tab="personal">Personal Training</button>
+                    <button class="tab-btn" data-tab="group">Group Classes</button>
+                    <button class="tab-btn" data-tab="specialized">Specialized Programs</button>
+                </div>
+                
+                <div class="tabs-content">
+                    <div class="tab-pane active" id="strength">
+                        <div class="tab-content-inner">
+                            <div class="tab-image">
+                                <img src="https://media.istockphoto.com/id/1937164504/photo/man-dumbbell-and-weightlifting-in-fitness-workout-or-arm-exercise-on-bench-at-indoor-gym.jpg?s=612x612&w=0&k=20&c=0hE2lkA56dsaWVkSZrmeiEf04jRC3yUrtbigGWfXvvU=" alt="Strength Training">
+                            </div>
+                            <div class="tab-text">
+                                <h3>Strength Training</h3>
+                                <p>Build muscle, increase strength, and improve bone density with our comprehensive strength training programs. Our facility features:</p>
+                                <ul>
+                                    <li>Free weights area with barbells, dumbbells, and kettlebells</li>
+                                    <li>Modern strength machines for all major muscle groups</li>
+                                    <li>Power racks and squat stations</li>
+                                    <li>Functional training area with TRX, resistance bands, and medicine balls</li>
+                                    <li>Expert guidance on proper form and technique</li>
+                                </ul>
+                                <p>Whether you're a beginner or an experienced lifter, our trainers will help you develop a program tailored to your goals.</p>
+                                <a href="membership.html" class="btn btn-primary">START STRENGTH TRAINING</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-pane" id="cardio">
+                        <div class="tab-content-inner">
+                            <div class="tab-image">
+                                <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Cardio Training">
+                            </div>
+                            <div class="tab-text">
+                                <h3>Cardio Training</h3>
+                                <p>Improve cardiovascular health, burn calories, and boost endurance with our state-of-the-art cardio equipment:</p>
+                                <ul>
+                                    <li>Treadmills with incline and decline features</li>
+                                    <li>Elliptical trainers with adjustable resistance</li>
+                                    <li>Stationary bikes including upright and recumbent</li>
+                                    <li>Rowing machines for full-body cardio</li>
+                                    <li>Stair climbers and step mills</li>
+                                    <li>Arc trainers and AMTs</li>
+                                </ul>
+                                <p>All cardio equipment features individual entertainment screens and connectivity options to track your workouts.</p>
+                                <a href="membership.html" class="btn btn-primary">START CARDIO TRAINING</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-pane" id="personal">
+                        <div class="tab-content-inner">
+                            <div class="tab-image">
+                                <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Personal Training">
+                            </div>
+                            <div class="tab-text">
+                                <h3>Personal Training</h3>
+                                <p>Get one-on-one attention and customized workout plans with our certified personal trainers:</p>
+                                <ul>
+                                    <li>Initial fitness assessment and goal setting</li>
+                                    <li>Customized workout plans based on your goals and fitness level</li>
+                                    <li>Nutrition guidance and meal planning</li>
+                                    <li>Technique correction and injury prevention</li>
+                                    <li>Accountability and motivation</li>
+                                    <li>Progress tracking and program adjustments</li>
+                                </ul>
+                                <p>Our trainers have specialties in weight loss, muscle building, athletic performance, rehabilitation, and more.</p>
+                                <a href="trainers.html" class="btn btn-primary">VIEW OUR TRAINERS</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-pane" id="group">
+                        <div class="tab-content-inner">
+                            <div class="tab-image">
+                                <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Group Classes">
+                            </div>
+                            <div class="tab-text">
+                                <h3>Group Classes</h3>
+                                <p>Join our energetic group fitness classes for motivation, variety, and community:</p>
+                                <ul>
+                                    <li><strong>Yoga:</strong> Improve flexibility, balance, and mindfulness</li>
+                                    <li><strong>Spin/Cycling:</strong> High-energy indoor cycling classes</li>
+                                    <li><strong>HIIT:</strong> High-Intensity Interval Training for maximum calorie burn</li>
+                                    <li><strong>Zumba:</strong> Dance-based cardio workout</li>
+                                    <li><strong>Pilates:</strong> Core strengthening and body alignment</li>
+                                    <li><strong>Bootcamp:</strong> Total-body conditioning classes</li>
+                                    <li><strong>Strength & Conditioning:</strong> Group strength training sessions</li>
+                                </ul>
+                                <p>Classes are included with all membership levels and suitable for all fitness levels.</p>
+                                <a href="membership.html" class="btn btn-primary">VIEW CLASS SCHEDULE</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-pane" id="specialized">
+                        <div class="tab-content-inner">
+                            <div class="tab-image">
+                                <img src="https://images.unsplash.com/photo-1534367507877-0edd93bd013b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Specialized Programs">
+                            </div>
+                            <div class="tab-text">
+                                <h3>Specialized Programs</h3>
+                                <p>Target specific goals with our specialized fitness programs:</p>
+                                <ul>
+                                    <li><strong>Weight Loss Program:</strong> 12-week transformation program with nutrition guidance</li>
+                                    <li><strong>Strength & Muscle Building:</strong> Progressive overload program for muscle growth</li>
+                                    <li><strong>Pre/Post Natal Fitness:</strong> Safe exercise programs for expecting and new mothers</li>
+                                    <li><strong>Senior Fitness:</strong> Low-impact programs focused on mobility and strength</li>
+                                    <li><strong>Athletic Performance:</strong> Sport-specific training for athletes</li>
+                                    <li><strong>Rehabilitation:</strong> Post-injury recovery with certified trainers</li>
+                                    <li><strong>Corporate Wellness:</strong> On-site fitness programs for businesses</li>
+                                </ul>
+                                <p>All specialized programs include regular assessments and progress tracking.</p>
+                                <a href="contact.html" class="btn btn-primary">INQUIRE ABOUT PROGRAMS</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Class Schedule -->
+    <section class="class-schedule">
+        <div class="container">
+            <h2 class="section-title">GROUP CLASS SCHEDULE</h2>
+            <p class="section-subtitle">Join our energizing group fitness classes</p>
+            
+            <div class="schedule-container">
+                <div class="schedule-tabs">
+                    <button class="day-btn active" data-day="monday">Monday</button>
+                    <button class="day-btn" data-day="tuesday">Tuesday</button>
+                    <button class="day-btn" data-day="wednesday">Wednesday</button>
+                    <button class="day-btn" data-day="thursday">Thursday</button>
+                    <button class="day-btn" data-day="friday">Friday</button>
+                    <button class="day-btn" data-day="saturday">Saturday</button>
+                    <button class="day-btn" data-day="sunday">Sunday</button>
+                </div>
+                
+                <div class="schedule-content">
+                    <div class="day-schedule active" id="monday">
+                        <div class="schedule-item">
+                            <div class="class-time">6:00 AM</div>
+                            <div class="class-details">
+                                <h4>Morning Yoga</h4>
+                                <p>Sarah Johnson • Studio A</p>
+                            </div>
+                            <div class="class-action">
+                                <a href="#" class="btn btn-small">RESERVE</a>
+                            </div>
+                        </div>
+                        
+                        <div class="schedule-item">
+                            <div class="class-time">8:00 AM</div>
+                            <div class="class-details">
+                                <h4>Spin Class</h4>
+                                <p>Alex Smith • Spin Studio</p>
+                            </div>
+                            <div class="class-action">
+                                <a href="#" class="btn btn-small">RESERVE</a>
+                            </div>
+                        </div>
+                        
+                        <div class="schedule-item">
+                            <div class="class-time">12:00 PM</div>
+                            <div class="class-details">
+                                <h4>Lunchtime HIIT</h4>
+                                <p>John Doe • Studio B</p>
+                            </div>
+                            <div class="class-action">
+                                <a href="#" class="btn btn-small">RESERVE</a>
+                            </div>
+                        </div>
+                        
+                        <div class="schedule-item">
+                            <div class="class-time">6:00 PM</div>
+                            <div class="class-details">
+                                <h4>Evening Strength</h4>
+                                <p>John Doe • Main Floor</p>
+                            </div>
+                            <div class="class-action">
+                                <a href="#" class="btn btn-small">RESERVE</a>
+                            </div>
+                        </div>
+                        
+                        <div class="schedule-item">
+                            <div class="class-time">7:30 PM</div>
+                            <div class="class-details">
+                                <h4>Zumba</h4>
+                                <p>Maria Rodriguez • Studio A</p>
+                            </div>
+                            <div class="class-action">
+                                <a href="#" class="btn btn-small">RESERVE</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="day-schedule" id="tuesday">
+                        <!-- Similar structure for Tuesday -->
+                        <div class="schedule-item">
+                            <div class="class-time">6:00 AM</div>
+                            <div class="class-details">
+                                <h4>Morning Bootcamp</h4>
+                                <p>Alex Smith • Studio B</p>
+                            </div>
+                            <div class="class-action">
+                                <a href="#" class="btn btn-small">RESERVE</a>
+                            </div>
+                        </div>
+                        
+                        <div class="schedule-item">
+                            <div class="class-time">9:00 AM</div>
+                            <div class="class-details">
+                                <h4>Senior Fitness</h4>
+                                <p>Sarah Johnson • Studio A</p>
+                            </div>
+                            <div class="class-action">
+                                <a href="#" class="btn btn-small">RESERVE</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Other days would follow similar pattern -->
+                </div>
+                
+                <div class="schedule-note">
+                    <p><i class="fas fa-info-circle"></i> All classes are included with membership. Reservations open 24 hours in advance. Please arrive 10 minutes early.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Packages -->
+    <section class="service-packages">
+        <div class="container">
+            <h2 class="section-title">SERVICE PACKAGES</h2>
+            <p class="section-subtitle">Choose the right package for your fitness journey</p>
+            
+            <div class="packages-grid">
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3>Basic Training</h3>
+                        <div class="package-price">$99<span>/month</span></div>
+                    </div>
+                    <div class="package-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> 4 Personal Training Sessions</li>
+                            <li><i class="fas fa-check"></i> Fitness Assessment</li>
+                            <li><i class="fas fa-check"></i> Basic Workout Plan</li>
+                            <li><i class="fas fa-times"></i> Nutrition Guidance</li>
+                            <li><i class="fas fa-times"></i> Progress Tracking</li>
+                        </ul>
+                    </div>
+                    <div class="package-footer">
+                        <a href="membership.html" class="btn btn-primary">SELECT PACKAGE</a>
+                    </div>
+                </div>
+                
+                <div class="package-card featured">
+                    <div class="package-badge">MOST POPULAR</div>
+                    <div class="package-header">
+                        <h3>Premium Training</h3>
+                        <div class="package-price">$199<span>/month</span></div>
+                    </div>
+                    <div class="package-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> 8 Personal Training Sessions</li>
+                            <li><i class="fas fa-check"></i> Comprehensive Assessment</li>
+                            <li><i class="fas fa-check"></i> Customized Workout Plan</li>
+                            <li><i class="fas fa-check"></i> Nutrition Guidance</li>
+                            <li><i class="fas fa-check"></i> Progress Tracking</li>
+                        </ul>
+                    </div>
+                    <div class="package-footer">
+                        <a href="membership.html" class="btn btn-primary">SELECT PACKAGE</a>
+                    </div>
+                </div>
+                
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3>Elite Training</h3>
+                        <div class="package-price">$299<span>/month</span></div>
+                    </div>
+                    <div class="package-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> 12 Personal Training Sessions</li>
+                            <li><i class="fas fa-check"></i> Advanced Assessment</li>
+                            <li><i class="fas fa-check"></i> Customized Workout Plan</li>
+                            <li><i class="fas fa-check"></i> Meal Planning</li>
+                            <li><i class="fas fa-check"></i> Weekly Progress Tracking</li>
+                        </ul>
+                    </div>
+                    <div class="package-footer">
+                        <a href="membership.html" class="btn btn-primary">SELECT PACKAGE</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>READY TO TRANSFORM YOUR FITNESS?</h2>
+                <p>Book a free consultation with one of our trainers to discuss your goals</p>
+                <a href="contact.html" class="btn btn-primary btn-large">BOOK CONSULTATION</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">
+                        <span class="logo-text">PRIME</span>
+                        <span class="logo-sub">FITNESS</span>
+                    </a>
+                    <p>Prime Fitness is a premium gym focused on strength, cardio and lifestyle fitness.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="trainers.html">Trainers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Other Links</h3>
+                    <ul>
+                        <li><a href="membership.html">Membership</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Fitness Street, New York, NY 10001</li>
+                        <li><i class="fas fa-phone"></i> (123) 456-7890</li>
+                        <li><i class="fas fa-envelope"></i> info@primefitness.com</li>
+                        <li><i class="fas fa-clock"></i> Open 24/7</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Prime Fitness. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+    
+    <script>
+        // Services page specific JavaScript
+        $(document).ready(function() {
+            // Service tabs functionality
+            $('.tab-btn').click(function() {
+                const tabId = $(this).data('tab');
+                
+                // Update active tab button
+                $('.tab-btn').removeClass('active');
+                $(this).addClass('active');
+                
+                // Show corresponding tab content
+                $('.tab-pane').removeClass('active');
+                $('#' + tabId).addClass('active');
+            });
+            
+            // Class schedule tabs
+            $('.day-btn').click(function() {
+                const day = $(this).data('day');
+                
+                // Update active day button
+                $('.day-btn').removeClass('active');
+                $(this).addClass('active');
+                
+                // Show corresponding day schedule
+                $('.day-schedule').removeClass('active');
+                $('#' + day).addClass('active');
+            });
+            
+            // Class reservation
+            $('.btn-small').click(function(e) {
+                e.preventDefault();
+                const className = $(this).closest('.schedule-item').find('h4').text();
+                alert('Reservation for "' + className + '" has been added to your cart. Please proceed to checkout.');
+            });
+        });
+    </script>
+    
+    <style>
+        /* Additional styles for services page */
+        .page-hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 150px 0 80px;
+            text-align: center;
+            margin-top: 80px;
+        }
+        
+        .page-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+        }
+        
+        .page-hero p {
+            font-size: 1.3rem;
+            color: var(--light-gray);
+        }
+        
+        .services-overview {
+            padding: 80px 0;
+            background-color: white;
+        }
+        
+        .services-tabs {
+            margin-top: 40px;
+        }
+        
+        .tabs-header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+        
+        .tab-btn {
+            padding: 12px 25px;
+            background-color: var(--light-color);
+            border: none;
+            border-radius: var(--border-radius);
+            font-family: 'Oswald', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .tab-btn:hover, .tab-btn.active {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        
+        .tab-pane {
+            display: none;
+        }
+        
+        .tab-pane.active {
+            display: block;
+        }
+        
+        .tab-content-inner {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+        
+        .tab-image {
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+        
+        .tab-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        .tab-text h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: var(--primary-color);
+        }
+        
+        .tab-text ul {
+            list-style: none;
+            margin: 20px 0;
+        }
+        
+        .tab-text ul li {
+            margin-bottom: 10px;
+            padding-left: 25px;
+            position: relative;
+        }
+        
+        .tab-text ul li:before {
+            content: '•';
+            color: var(--primary-color);
+            font-size: 1.5rem;
+            position: absolute;
+            left: 0;
+            top: -5px;
+        }
+        
+        .class-schedule {
+            padding: 80px 0;
+            background-color: var(--light-color);
+        }
+        
+        .schedule-container {
+            max-width: 900px;
+            margin: 40px auto 0;
+            background-color: white;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            overflow: hidden;
+        }
+        
+        .schedule-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            background-color: var(--secondary-color);
+        }
+        
+        .day-btn {
+            flex: 1;
+            min-width: 120px;
+            padding: 15px;
+            background-color: transparent;
+            border: none;
+            color: white;
+            font-family: 'Oswald', sans-serif;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .day-btn:hover, .day-btn.active {
+            background-color: var(--primary-color);
+        }
+        
+        .day-schedule {
+            display: none;
+            padding: 30px;
+        }
+        
+        .day-schedule.active {
+            display: block;
+        }
+        
+        .schedule-item {
+            display: flex;
+            align-items: center;
+            padding: 20px 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .schedule-item:last-child {
+            border-bottom: none;
+        }
+        
+        .class-time {
+            width: 100px;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+        
+        .class-details {
+            flex: 1;
+        }
+        
+        .class-details h4 {
+            margin-bottom: 5px;
+            font-size: 1.2rem;
+        }
+        
+        .class-details p {
+            color: var(--gray-color);
+            font-size: 0.9rem;
+        }
+        
+        .schedule-note {
+            padding: 20px;
+            background-color: rgba(255, 0, 0, 0.1);
+            border-top: 1px solid #eee;
+            text-align: center;
+        }
+        
+        .schedule-note i {
+            color: var(--primary-color);
+            margin-right: 10px;
+        }
+        
+        .service-packages {
+            padding: 80px 0;
+            background-color: white;
+        }
+        
+        .packages-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .package-card {
+            background-color: var(--light-color);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            position: relative;
+        }
+        
+        .package-card.featured {
+            transform: scale(1.05);
+            border: 2px solid var(--primary-color);
+        }
+        
+        .package-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .package-card.featured:hover {
+            transform: scale(1.05) translateY(-10px);
+        }
+        
+        .package-badge {
+            position: absolute;
+            top: 20px;
+            right: -30px;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 8px 30px;
+            transform: rotate(45deg);
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+        
+        .package-header {
+            padding: 30px 20px;
+            text-align: center;
+            background-color: var(--secondary-color);
+            color: white;
+        }
+        
+        .package-header h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: white;
+        }
+        
+        .package-price {
+            font-size: 2.5rem;
+            font-weight: 800;
+        }
+        
+        .package-price span {
+            font-size: 1rem;
+            font-weight: normal;
+        }
+        
+        .package-features {
+            padding: 30px 20px;
+        }
+        
+        .package-features ul {
+            list-style: none;
+        }
+        
+        .package-features li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .package-features i {
+            margin-right: 10px;
+            width: 20px;
+        }
+        
+        .package-features .fa-check {
+            color: #28a745;
+        }
+        
+        .package-features .fa-times {
+            color: #dc3545;
+        }
+        
+        .package-footer {
+            padding: 0 20px 30px;
+            text-align: center;
+        }
+        
+        @media (max-width: 768px) {
+            .tab-content-inner {
+                grid-template-columns: 1fr;
+            }
+            
+            .package-card.featured {
+                transform: scale(1);
+            }
+            
+            .package-card.featured:hover {
+                transform: translateY(-10px);
+            }
+            
+            .page-hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .tabs-header {
+                flex-direction: column;
+            }
+            
+            .tab-btn {
+                width: 100%;
+                margin-bottom: 10px;
+            }
+        }
+    </style>
+</body>
+</html>

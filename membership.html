@@ -1,0 +1,623 @@
+<!-- membership.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime Fitness | Membership Plans</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="index.html" class="logo">
+                    <span class="logo-text">PRIME</span>
+                    <span class="logo-sub">FITNESS</span>
+                </a>
+                
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="trainers.html" class="nav-link">Trainers</a></li>
+                    <li><a href="membership.html" class="nav-link active">Membership</a></li>
+                    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li><a href="membership.html" class="btn btn-primary btn-small">Join Now</a></li>
+                </ul>
+                
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Membership Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>MEMBERSHIP PLANS</h1>
+            <p>Choose the perfect plan for your fitness journey</p>
+        </div>
+    </section>
+
+    <!-- Membership Plans -->
+    <section class="membership-plans">
+        <div class="container">
+            <h2 class="section-title">CHOOSE YOUR PLAN</h2>
+            <p class="section-subtitle">All plans include access to our facilities and basic amenities</p>
+            
+            <div class="plans-grid">
+                <div class="plan-card">
+                    <div class="plan-header">
+                        <h3>BASIC</h3>
+                        <div class="plan-price">
+                            <span class="currency">$</span>
+                            <span class="amount">30</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <p class="plan-desc">Perfect for beginners</p>
+                    </div>
+                    
+                    <div class="plan-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Access to gym floor</li>
+                            <li><i class="fas fa-check"></i> Locker room access</li>
+                            <li><i class="fas fa-check"></i> Basic equipment</li>
+                            <li><i class="fas fa-times"></i> Group classes</li>
+                            <li><i class="fas fa-times"></i> Personal trainer</li>
+                            <li><i class="fas fa-times"></i> Wellness assessment</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="plan-footer">
+                        <button class="btn btn-primary btn-select" data-plan="basic">SELECT PLAN</button>
+                    </div>
+                </div>
+                
+                <div class="plan-card featured">
+                    <div class="plan-badge">MOST POPULAR</div>
+                    <div class="plan-header">
+                        <h3>PRO</h3>
+                        <div class="plan-price">
+                            <span class="currency">$</span>
+                            <span class="amount">50</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <p class="plan-desc">Best value for regulars</p>
+                    </div>
+                    
+                    <div class="plan-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Access to gym floor</li>
+                            <li><i class="fas fa-check"></i> Locker room access</li>
+                            <li><i class="fas fa-check"></i> All equipment</li>
+                            <li><i class="fas fa-check"></i> Group classes</li>
+                            <li><i class="fas fa-times"></i> Personal trainer</li>
+                            <li><i class="fas fa-check"></i> Wellness assessment</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="plan-footer">
+                        <button class="btn btn-primary btn-select" data-plan="pro">SELECT PLAN</button>
+                    </div>
+                </div>
+                
+                <div class="plan-card">
+                    <div class="plan-header">
+                        <h3>PREMIUM</h3>
+                        <div class="plan-price">
+                            <span class="currency">$</span>
+                            <span class="amount">80</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <p class="plan-desc">For serious athletes</p>
+                    </div>
+                    
+                    <div class="plan-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Access to gym floor</li>
+                            <li><i class="fas fa-check"></i> Locker room access</li>
+                            <li><i class="fas fa-check"></i> All equipment</li>
+                            <li><i class="fas fa-check"></i> Group classes</li>
+                            <li><i class="fas fa-check"></i> Personal trainer (2 sessions)</li>
+                            <li><i class="fas fa-check"></i> Wellness assessment</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="plan-footer">
+                        <button class="btn btn-primary btn-select" data-plan="premium">SELECT PLAN</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="membership-note">
+                <p><i class="fas fa-info-circle"></i> All plans include 24/7 access. Annual contracts get 1 month free. No long-term contract required for monthly plans.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Membership Form -->
+    <section class="membership-form-section">
+        <div class="container">
+            <div class="form-container">
+                <h2 class="section-title">SIGN UP NOW</h2>
+                <p class="section-subtitle">Fill out the form below to start your fitness journey</p>
+                
+                <form id="membershipForm">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your full name">
+                        <div class="error" id="nameError"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email">
+                        <div class="error" id="emailError"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="plan">Select Membership Plan *</label>
+                        <select id="plan" name="plan">
+                            <option value="">Choose a plan</option>
+                            <option value="basic">Basic - $30/month</option>
+                            <option value="pro">Pro - $50/month</option>
+                            <option value="premium">Premium - $80/month</option>
+                        </select>
+                        <div class="error" id="planError"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" name="terms" required>
+                            I agree to the <a href="#">Terms and Conditions</a> *
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-large btn-block">SUBMIT APPLICATION</button>
+                    
+                    <div class="form-success">
+                        <p><i class="fas fa-check-circle"></i> Thank you for your application! We'll contact you within 24 hours.</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title">FREQUENTLY ASKED QUESTIONS</h2>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Can I cancel my membership anytime?</h3>
+                        <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, you can cancel your monthly membership anytime with a 30-day notice. Annual memberships can be canceled with a prorated refund.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Do you offer student discounts?</h3>
+                        <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we offer a 15% discount for students with a valid student ID. Please bring your ID when signing up.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Is there a joining fee?</h3>
+                        <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We waive the joining fee for all annual memberships. For monthly plans, there's a one-time $25 registration fee.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Can I freeze my membership?</h3>
+                        <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, you can freeze your membership for up to 3 months per year for medical or travel reasons with proper documentation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">
+                        <span class="logo-text">PRIME</span>
+                        <span class="logo-sub">FITNESS</span>
+                    </a>
+                    <p>Prime Fitness is a premium gym focused on strength, cardio and lifestyle fitness.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="trainers.html">Trainers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Other Links</h3>
+                    <ul>
+                        <li><a href="membership.html">Membership</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Fitness Street, New York, NY 10001</li>
+                        <li><i class="fas fa-phone"></i> (123) 456-7890</li>
+                        <li><i class="fas fa-envelope"></i> info@primefitness.com</li>
+                        <li><i class="fas fa-clock"></i> Open 24/7</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Prime Fitness. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+    <script>
+        // Additional membership page JavaScript
+        $(document).ready(function() {
+            // Plan selection
+            $('.btn-select').click(function() {
+                const plan = $(this).data('plan');
+                const planName = $(this).closest('.plan-card').find('h3').text();
+                const planPrice = $(this).closest('.plan-card').find('.amount').text();
+                
+                // Set the selected plan in the form
+                $('#plan').val(plan);
+                
+                // Scroll to form
+                $('html, body').animate({
+                    scrollTop: $('.membership-form-section').offset().top - 100
+                }, 800);
+                
+                // Highlight the selected plan
+                $('.plan-card').removeClass('selected');
+                $(this).closest('.plan-card').addClass('selected');
+            });
+            
+            // FAQ toggle
+            $('.faq-question').click(function() {
+                $(this).parent().toggleClass('active');
+                $(this).find('.faq-toggle i').toggleClass('fa-chevron-down fa-chevron-up');
+                $(this).siblings('.faq-answer').slideToggle(300);
+            });
+            
+            // Style for selected plan
+            $('.plan-card').click(function() {
+                $('.plan-card').removeClass('selected');
+                $(this).addClass('selected');
+            });
+        });
+    </script>
+    
+    <style>
+        /* Additional styles for membership page */
+        .page-hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 150px 0 80px;
+            text-align: center;
+            margin-top: 80px;
+        }
+        
+        .page-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+        }
+        
+        .page-hero p {
+            font-size: 1.3rem;
+            color: var(--light-gray);
+        }
+        
+        .membership-plans {
+            background-color: var(--light-color);
+        }
+        
+        .plans-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .plan-card {
+            background-color: white;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            position: relative;
+        }
+        
+        .plan-card.featured {
+            transform: scale(1.05);
+            border: 2px solid var(--primary-color);
+        }
+        
+        .plan-card.selected {
+            border: 3px solid var(--primary-color);
+            box-shadow: 0 10px 30px rgba(255, 0, 0, 0.2);
+        }
+        
+        .plan-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .plan-card.featured:hover {
+            transform: scale(1.05) translateY(-10px);
+        }
+        
+        .plan-badge {
+            position: absolute;
+            top: 20px;
+            right: -30px;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 8px 30px;
+            transform: rotate(45deg);
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+        
+        .plan-header {
+            padding: 30px 20px;
+            text-align: center;
+            background-color: var(--secondary-color);
+            color: white;
+        }
+        
+        .plan-header h3 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            color: white;
+        }
+        
+        .plan-price {
+            margin-bottom: 10px;
+        }
+        
+        .plan-price .currency {
+            font-size: 1.5rem;
+            vertical-align: top;
+        }
+        
+        .plan-price .amount {
+            font-size: 3.5rem;
+            font-weight: 800;
+            line-height: 1;
+        }
+        
+        .plan-price .period {
+            font-size: 1rem;
+            color: var(--light-gray);
+        }
+        
+        .plan-desc {
+            color: var(--light-gray);
+            font-size: 0.9rem;
+        }
+        
+        .plan-features {
+            padding: 30px 20px;
+        }
+        
+        .plan-features ul {
+            list-style: none;
+        }
+        
+        .plan-features li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .plan-features i {
+            margin-right: 10px;
+            width: 20px;
+        }
+        
+        .plan-features .fa-check {
+            color: #28a745;
+        }
+        
+        .plan-features .fa-times {
+            color: #dc3545;
+        }
+        
+        .plan-footer {
+            padding: 0 20px 30px;
+            text-align: center;
+        }
+        
+        .btn-block {
+            width: 100%;
+            display: block;
+        }
+        
+        .membership-note {
+            margin-top: 40px;
+            padding: 20px;
+            background-color: rgba(255, 0, 0, 0.1);
+            border-radius: var(--border-radius);
+            text-align: center;
+            border-left: 4px solid var(--primary-color);
+        }
+        
+        .membership-note i {
+            color: var(--primary-color);
+            margin-right: 10px;
+        }
+        
+        .membership-form-section {
+            background-color: white;
+        }
+        
+        .form-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: var(--light-color);
+            padding: 40px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+        }
+        
+        .form-group {
+            margin-bottom: 25px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+        
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: var(--border-radius);
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1rem;
+        }
+        
+        .form-group input:focus, .form-group select:focus {
+            outline: none;
+            border-color: var(--primary-color);
+        }
+        
+        .error {
+            color: #dc3545;
+            font-size: 0.9rem;
+            margin-top: 5px;
+            min-height: 20px;
+        }
+        
+        .form-success {
+            background-color: #d4edda;
+            color: #155724;
+            padding: 15px;
+            border-radius: var(--border-radius);
+            margin-top: 20px;
+            display: none;
+        }
+        
+        .form-success i {
+            margin-right: 10px;
+        }
+        
+        .faq {
+            background-color: var(--light-color);
+        }
+        
+        .faq-container {
+            max-width: 800px;
+            margin: 40px auto 0;
+        }
+        
+        .faq-item {
+            background-color: white;
+            margin-bottom: 15px;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .faq-question {
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+        }
+        
+        .faq-question h3 {
+            margin: 0;
+            font-size: 1.2rem;
+        }
+        
+        .faq-answer {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+        
+        .faq-item.active .faq-answer {
+            padding: 0 20px 20px;
+            max-height: 200px;
+        }
+        
+        @media (max-width: 768px) {
+            .page-hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .plan-card.featured {
+                transform: scale(1);
+            }
+            
+            .plan-card.featured:hover {
+                transform: translateY(-10px);
+            }
+            
+            .form-container {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</body>
+</html>
